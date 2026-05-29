@@ -1,0 +1,6 @@
+days = ("Понедельник", "Вторник", "Среда", "Четверг", "Пятница", "Суббота", "Воскресенье")
+weekend_count = int(input("Сколько выходных дней на неделе вы хотите? "))
+weekend_days = list(days[-weekend_count:])
+work_days = list(days[:-weekend_count])
+print(f"\nВаши выходные дни: {weekend_days}")
+print(f"Ваши рабочие дни: {work_days}")
